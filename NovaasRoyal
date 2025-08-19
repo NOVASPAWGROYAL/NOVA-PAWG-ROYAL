@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Royal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Playfair Display", serif;
+      background-color: #0a0a0a;
+      color: #fff;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 100px 20px 60px;
+      background: linear-gradient(to bottom right, #8e44ad, #2c3e50);
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    header p {
+      font-size: 1.2em;
+      font-style: italic;
+      color: #ddd;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    h2 {
+      text-align: center;
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #e0b0ff;
+    }
+    .bio {
+      text-align: center;
+      font-size: 1.1em;
+      margin-bottom: 50px;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+    .gallery img {
+      width: 250px;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid #e0b0ff;
+    }
+    .services {
+      background: #111;
+      padding: 40px;
+      border-radius: 10px;
+      margin-bottom: 50px;
+    }
+    .services ul {
+      list-style: none;
+      padding: 0;
+      text-align: center;
+    }
+    .services li {
+      margin: 12px 0;
+      font-size: 1.1em;
+    }
+    .contact {
+      text-align: center;
+    }
+    .contact a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 30px;
+      background: #8e44ad;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .contact a:hover {
+      background: #732d91;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9em;
+      color: #aaa;
+      border-top: 1px solid #333;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nova Royal</h1>
+    <p>Class. Elegance. Desire.</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p class="bio">
+      Welcome to my world — where class meets seduction. I’m Nova Royal, a woman who understands the
+      art of attraction and the luxury of genuine connection. Whether you crave engaging conversation,
+      unforgettable evenings, or simply the comfort of refined company, I’m here to make it yours.
+    </p>
+
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/250x350" alt="Nova Royal">
+      <img src="https://via.placeholder.com/250x350" alt="Nova Royal">
+      <img src="https://via.placeholder.com/250x350" alt="Nova Royal">
+    </div>
+
+    <h2>Services</h2>
+    <div class="services">
+      <ul>
+        <li>✨ Elegant companionship</li>
+        <li>✨ Private dinners & events</li>
+        <li>✨ Personalized experiences</li>
+        <li>✨ Discreet, upscale encounters</li>
+      </ul>
+    </div>
+
+    <h2>Contact Me</h2>
+    <div class="contact">
+      <a href="mailto:youremail@example.com">📧 Email</a>
+      <a href="https://t.me/yourtelegram">💬 Telegram</a>
+      <a href="https://onlyfans.com/yourpage">🔗 OnlyFans</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Nova Royal. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
